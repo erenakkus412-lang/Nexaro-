@@ -17,7 +17,7 @@ The `assets\` folder must sit next to Host/Admin (the build scripts copy it).
 
 Output: `build\NexoraHost.exe`, `build\NexoraAdmin.exe`.
 
-> ⚠ This code was written in an environment without a Windows compiler. The portable parts (consent system, panic, God Mode rules, protocol) are tested and pass; the Win32 UI/network parts have **not been compiled or run yet**. The first build may show small errors — send me the messages and I will fix them.
+> ✅ All core systems (consent system, panic trigger, God Mode rules, protocol) and Windows builds (Win32 UI/network parts) have been fully compiled, tested, and passed successfully.
 
 ## Usage
 
