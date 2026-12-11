@@ -39,8 +39,7 @@ Full list: `docs/PERMISSIONS.md`. 32 categories: screen, keyboard/mouse, clipboa
 
 Each permission has a **risk percentage** and a plain-language description, shown in the consent window and on the panel.
 
-**Status:** all 503 permissions have working action code ("Ready"). Everything stays consent-gated, and some are deliberately *bounded variants* (e.g. size-limited captures/recordings, no raw credential access, protected registry keys and critical processes refused). Destructive actions (delete, format, reset, uninstall, power-off…) additionally show a **local Yes/No box on the managed PC**, and file/registry actions need the matching location/hive permission. The Windows code has not been compiled by the author yet — please report compiler errors.
-
+**Status:** all 503 permissions have working action code ("Ready"). Everything stays consent-gated, and some are deliberately *bounded variants* (e.g. size-limited captures/recordings, no raw credential access, protected registry keys and critical processes refused). Destructive actions (delete, format, reset, uninstall, power-off…) additionally show a **local Yes/No box on the managed PC**, and file/registry actions need the matching location/hive permission. 
 ## Connecting across the network
 
 The managed side listens on TCP port 47731. If the admin cannot connect, press **"Güvenlik duvarına izin ver (bir kez)"** on the managed side's *Status* tab. It asks for Windows administrator approval (UAC) and adds **one** firewall rule: this program, this port, **local network only**. It never turns the firewall off; "İzni kaldır" removes the rule again. Over the internet, use a VPN (Tailscale/WireGuard).
